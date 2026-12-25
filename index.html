@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Mon assiette</title>
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-up/X7FfkeHvy0seUzAbkfLrkLF9DSBr3CHZLT6G6q+Q=' 'sha256-R2+T5Hsm4UEBSydVMuJLmav+FNbdtnoJwibxJFVqZs4=' 'sha256-079CZMlDsAni2QzEInRrMy9IvaFZHKwkmQgfrV+nPZo=' 'sha256-q74INVtBXqIi6P77DP8VBupZJTFq8qb8QNzhYeINZL0=' 'sha256-61xhS0flhh2Dk5jvq3YcLu5g7BUub7FODh8414I9GgU=' 'sha256-yygEMEha3YH2oUAkLbFKXfsycFbwKOOjaKrP315EwVg=' 'sha256-ATojlIhATJpJia/hPkZcHc3vOcHrKmu2h5XjlxEuoJ8=' 'sha256-9smdx0s4R1nTmjlV4vlNgGg+AALT4+f1ldKkX8fXeGg=' 'sha256-w9lnLwr/9G98wN20wD+6GmHIcbaChCpnxJnPzp+Jvvo=' 'sha256-ghV1oYVXgskZkSpnRDZoVpuDOxLEjk/gbbp5J+oEE5o=' 'sha256-3NGNbysl4k/6xzxqA1ITyi6HcaFjPTvGBJ/skWnFXYk='; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; manifest-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-up/X7FfkeHvy0seUzAbkfLrkLF9DSBr3CHZLT6G6q+Q=' 'sha256-R2+T5Hsm4UEBSydVMuJLmav+FNbdtnoJwibxJFVqZs4=' 'sha256-Dxzye0C/42rA1XMwzEWsTgcMU786crPTDXtrPAK4e/4=' 'sha256-ha8Y6ngCr7/LQzHCOLbjPpfZ7y/rUaZfzBsCYcvD7f4=' 'sha256-61xhS0flhh2Dk5jvq3YcLu5g7BUub7FODh8414I9GgU=' 'sha256-yygEMEha3YH2oUAkLbFKXfsycFbwKOOjaKrP315EwVg=' 'sha256-nn1OoSu1jU5P4MeecFCBbwZ1PZlsv3XcESRK8QxXDBA=' 'sha256-iz1j0slwUwBR+wvCUuOmQMrvxE77Qkj++0x0f4hlO4k=' 'sha256-QX6LsgVCSNWltx/NcyihaAz1RjwhS0y0PILQuewU0OM=' 'sha256-w9lnLwr/9G98wN20wD+6GmHIcbaChCpnxJnPzp+Jvvo=' 'sha256-ghV1oYVXgskZkSpnRDZoVpuDOxLEjk/gbbp5J+oEE5o=' 'sha256-3NGNbysl4k/6xzxqA1ITyi6HcaFjPTvGBJ/skWnFXYk='; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; manifest-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
 <meta name="description" content="Carnet de repas simple : note ce que tu manges, l’assiette montre ce qu’il te reste.">
 <meta name="robots" content="noindex">
@@ -90,6 +90,10 @@ u{display:block;height:6px;border-radius:3px;background:var(--line);overflow:hid
 .sw{display:flex;align-items:center;gap:12px;min-height:48px;cursor:pointer;margin-top:6px}.sw input{appearance:none;width:46px;height:28px;border-radius:14px;background:var(--mut);position:relative;flex:none;margin:0;cursor:pointer;transition:background .15s}.sw input::after{content:"";position:absolute;inset:3px auto 3px 3px;width:22px;border-radius:50%;background:#fff;transition:transform .15s}.sw input:checked{background:#2340c7}@media(prefers-color-scheme:dark){.sw input:checked{background:#5a74ea}}.sw input:checked::after{transform:translateX(18px)}
 
 
+.sport .fine{margin:0 0 6px}.types{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.types label{position:relative;min-height:44px;padding:0 15px;border-radius:22px;background:var(--soft);font-weight:500;display:grid;place-items:center;cursor:pointer}.types .link{padding:0 10px}.types input{position:absolute;opacity:0}.types label:has(:checked){background:var(--act);color:var(--on-act)}.types label:focus-within{outline:3px solid var(--blue);outline-offset:2px}
+.okk>span{flex:1}.long{background:var(--soft);border-radius:16px;padding:14px 16px;margin-top:16px}.long p{margin:0}#sp>.fine{margin-top:6px}#sp h3{margin-bottom:0}
+
+
 .segs{display:flex;gap:4px;background:rgb(22 26 43/.08);border-radius:13px;padding:4px;margin-top:16px}@media(prefers-color-scheme:dark){.segs{background:rgb(255 255 255/.09)}}#sheet .segs{margin-top:8px;background:var(--soft)}
 .segs>button,.segs label{flex:1;min-height:42px;border-radius:10px;font-weight:600;font-size:17px;text-align:center;cursor:pointer}.segs>button[aria-pressed=true]{background:var(--paper);color:var(--ink)}
 .segs label{position:relative;display:grid;place-items:center}.segs input,.rads input{position:absolute;opacity:0}.segs label:has(:checked){background:var(--act);color:var(--on-act)}.segs label:focus-within,.rads label:focus-within{outline:3px solid var(--blue)}.segs small{display:block;font-weight:500;font-size:15px;line-height:1.2;padding-bottom:4px}
@@ -105,7 +109,7 @@ u{display:block;height:6px;border-radius:3px;background:var(--line);overflow:hid
 .leg li{display:grid;grid-template-columns:14px 1fr auto 96px;gap:9px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line)}.leg li:last-child{border:0}.leg i{width:12px;height:12px;border-radius:4px}.leg span{color:var(--mut);font-size:16px;text-align:right}.leg b{font-weight:600}
 .heat{display:grid;grid-template-columns:86px repeat(7,minmax(0,1fr));gap:3px;align-items:center;font-size:15px;text-align:center}.heat b{font-weight:600;color:var(--mut)}.heat em{font-style:normal;text-align:left;line-height:1.15;color:var(--mut)}.heat i{font-style:normal;height:38px;line-height:38px;border-radius:5px;font-variant-numeric:tabular-nums;font-size:14.5px;letter-spacing:-.02em}
 .h0{background:var(--h0)}.h1{background:var(--h1)}.h2{background:var(--h2)}.h3{background:var(--h3);color:#0b1030}@media(prefers-color-scheme:dark){.h3{color:#fff}}.h4{background:var(--h4);color:#fff}.h5{background:var(--h5);color:#fff}@media(prefers-color-scheme:dark){.h5{color:#10131f}}
-.tops{margin-top:8px!important}.tops button{width:100%;text-align:left;display:grid;grid-template-columns:1fr auto;gap:3px 12px;padding:9px 0}.tops u{grid-column:1/-1}.tops i{grid-column:1/-1;font-style:normal;color:var(--mut);font-size:16px}.tops b{font-weight:600}
+.tops{margin-top:8px!important}.tops button,.tops .lg{width:100%;text-align:left;display:grid;grid-template-columns:1fr auto;gap:3px 12px;padding:9px 0}.tops u{grid-column:1/-1}.tops i{grid-column:1/-1;font-style:normal;color:var(--mut);font-size:16px}.tops b{font-weight:600}
 .pn li{display:flex;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}.pn div{flex:1}.pn p{margin:0;color:var(--mut);font-size:17px}.pn b{font-weight:600}.pn i{font-style:normal;font-size:16px;color:var(--mut);text-align:right;max-width:34%}.ok{color:var(--ok)}.bad{color:var(--bad)}
 .nuts li{display:grid;grid-template-columns:1fr auto 78px;gap:4px 12px;align-items:center;padding:8px 0}.nl{font-weight:500}.nl em{display:block;font-style:normal;font-size:15px;color:var(--mut);line-height:1.2;font-weight:400}.nv{font-weight:600;white-space:nowrap}.nv i{font-style:normal;font-weight:400;color:var(--mut);font-size:16px}.nuts u{grid-column:1/3;background:linear-gradient(90deg,var(--line) 0 calc(66.66% - 1px),var(--ink) calc(66.66% - 1px) calc(66.66% + 1px),var(--line) 0);overflow:visible;position:relative}.nuts s{position:relative;mix-blend-mode:normal;opacity:.92}.nuts .over s{background:var(--red)}.ns{font-size:16px;font-weight:600;display:flex;align-items:center;gap:4px;color:var(--mut)}.ns svg{width:18px;height:18px}.ns.ok{color:var(--ok)}.ns.bad{color:var(--bad)}
 .rt{font-size:25px;margin:6px 0 0}.cons{margin-top:16px}.cons li{display:flex;gap:12px;padding:11px 0;border-top:1px solid var(--line)}.cons p,.nutc p,.acts p{margin:2px 0 0}.cons .bien svg{color:var(--ok)}.cons .attention svg{color:var(--bad)}.cons .habitude svg{color:var(--blue)}.nutc li{padding:8px 0}
@@ -3818,15 +3822,15 @@ globalThis.A.PREM = { lait: 19033, riz: 9104, poulet: 36005, dinde: 36306, beurr
   // ---------- Agrégats de période ----------
   A.range = (from, to) => { const o = []; for (let d = from; d <= to; d = A.add(d, 1)) o.push(d); return o; };
   A.period = (days, from, to, target, today = A.today()) => {
-    const dates = A.range(from, to), rows = [], sum = { cov: {}, fl: 0 }, foods = {}, mom = {}, grid = {}, cats = {}; let n = 0, nd = 0, on = 0, logged = 0; // n : journées comptées, nd : celles dont les aliments sont connus
+    const dates = A.range(from, to), rows = [], sum = { cov: {}, fl: 0 }, foods = {}, mom = {}, grid = {}, cats = {}; let n = 0, nd = 0, on = 0, logged = 0, plus = 0; // n : journées comptées, nd : celles dont les aliments sont connus
     for (const k of A.COLS) sum[k] = sum.cov[k] = 0;
     for (const [m] of A.MOM) mom[m] = 0;
     for (const d of dates) {
-      const day = days[d], has = A.has(day), t = A.dayT(day), ok = A.counted(day, target, today), tg = (day && day.c) || target;
+      const day = days[d], has = A.has(day), t = A.dayT(day), ok = A.counted(day, target, today), x = A.extra ? A.extra(d) : 0, tg = ((day && day.c) || target) + x; // x : calories ajoutées pour une longue séance de sport
       if (has) logged++;
       rows.push({ d, t, ok, has, tg });
       if (!ok) continue;
-      n++; if (t.kcal <= tg * 1.05) on++;
+      n++; plus += x; if (t.kcal <= tg * 1.05) on++;
       const w = A.dow(d); grid[w] = grid[w] || { n: 0, nd: 0, kcal: 0, pdj: 0, dej: 0, col: 0, din: 0 }; grid[w].n++; grid[w].kcal += t.kcal; sum.kcal += t.kcal;
       if (t.imp) continue;
       nd++; grid[w].nd++;
@@ -3842,7 +3846,7 @@ globalThis.A.PREM = { lait: 19033, riz: 9104, poulet: 36005, dinde: 36306, beurr
     for (const k of A.COLS) { avg[k] = nd ? sum[k] / nd : 0; avg.cov[k] = nd ? sum.cov[k] / nd : 0; } avg.kcal = n ? sum.kcal / n : 0; avg.fl = nd ? sum.fl / nd : 0;
     for (const m in mom) mom[m] = nd ? mom[m] / nd : 0;
     for (const g of Object.values(grid)) { g.kcal /= g.n; for (const [m] of A.MOM) g[m] = g.nd ? g[m] / g.nd : 0; }
-    return { from, to, dates, rows, n, nd, on, logged, avg, mom, grid, cats, foods: Object.values(foods) };
+    return { from, to, dates, rows, n, nd, on, logged, plus: n ? plus / n : 0, avg, mom, grid, cats, foods: Object.values(foods) };
   };
   // Regroupe les jours en semaines (90 j) ou mois (1 an)
   A.bucket = (rows, by) => {
@@ -3854,7 +3858,7 @@ globalThis.A.PREM = { lait: 19033, riz: 9104, poulet: 36005, dinde: 36306, beurr
 <script>// Stockage : tout reste sur ce téléphone, dans la base locale du navigateur (IndexedDB). Un document par journée, pesée, aliment ou repas.
 (function () {
   const A = globalThis.A;
-  const S = (A.S = { ready: false, off: null, days: {}, weights: [], foods: {}, meals: {}, profil: null, deco: null, divers: {}, failed: new Map() });
+  const S = (A.S = { ready: false, off: null, days: {}, sport: {}, weights: [], foods: {}, meals: {}, profil: null, deco: null, divers: {}, failed: new Map() });
   const clean = o => JSON.parse(JSON.stringify(o)); // retire undefined
   const NOM = 'assiette-famille';
   let base = null;
@@ -3878,6 +3882,7 @@ globalThis.A.PREM = { lait: 19033, riz: 9104, poulet: 36005, dinde: 36306, beurr
   const poser = (path, x) => {
     const i = path.indexOf('/'), c = path.slice(0, i), id = path.slice(i + 1);
     if (c === 'days') { if (x) S.days[id] = x; else delete S.days[id]; }
+    else if (c === 'sport') { if (x) S.sport[id] = x; else delete S.sport[id]; }
     else if (c === 'weights') S.weights = S.weights.filter(w => w.d !== id).concat(x ? { d: id, kg: +x.kg } : []).sort((a, b) => (a.d < b.d ? -1 : 1));
     else if (c === 'foods') { if (x) S.foods[id] = { ...x, id }; else delete S.foods[id]; }
     else if (c === 'meals') { if (x) S.meals[id] = { ...x, id }; else delete S.meals[id]; }
@@ -3885,7 +3890,7 @@ globalThis.A.PREM = { lait: 19033, riz: 9104, poulet: 36005, dinde: 36306, beurr
     else if (path === 'settings/deco') S.deco = x || null;
     else if (path === 'settings/divers') S.divers = x || {};
   };
-  const vider = () => Object.assign(S, { days: {}, weights: [], foods: {}, meals: {}, profil: null, deco: null, divers: {} });
+  const vider = () => Object.assign(S, { days: {}, sport: {}, weights: [], foods: {}, meals: {}, profil: null, deco: null, divers: {} });
 
   const last = {}; // chemin -> écriture en cours / en attente
   // Une seule écriture à la fois par document ; seule la dernière version en attente part.
@@ -3916,6 +3921,11 @@ globalThis.A.PREM = { lait: 19033, riz: 9104, poulet: 36005, dinde: 36306, beurr
     if (d === A.today() || !day.c) day.c = A.goal ? A.goal().kcal : day.c;
     if (!day.items.length) { delete S.days[d]; A.save('days/' + d, null); } else { S.days[d] = day; A.save('days/' + d, day); }
     A.changed(); return day;
+  }));
+
+  // Séances de sport : un document par jour, à part des repas. fn reçoit la liste du jour et renvoie la nouvelle.
+  A.editSport = (d, fn) => (chain['s' + d] = (chain['s' + d] || Promise.resolve()).catch(() => {}).then(() => {
+    const s = fn(clean(A.seances(d))), x = { d, s }; if (s.length) S.sport[d] = x; else delete S.sport[d]; A.save('sport/' + d, s.length ? x : null); A.changed();
   }));
 
   A.saveProfil = p => { S.profil = p; A.save('settings/profil', p); A.changed(); };
@@ -3950,14 +3960,15 @@ globalThis.A.PREM = { lait: 19033, riz: 9104, poulet: 36005, dinde: 36306, beurr
   const date = s => /^\d{4}-\d\d-\d\d$/.test(s) && !isNaN(A.day(s)), nb = x => typeof x === 'number' && isFinite(x) && x >= 0;
   const okV = v => v && typeof v === 'object' && nb(v.kcal) && Object.values(v).every(nb), okIt = i => i && typeof i === 'object' && typeof i.n === 'string' && nb(i.g) && okV(i.v);
   const bon = {
-    days: (id, x) => date(id) && x.d === id && Array.isArray(x.items) && x.items.every(i => okIt(i) && A.MOM.some(m => m[0] === i.m) && typeof i.id === 'string'), weights: (id, x) => date(id) && nb(x.kg) && x.kg >= 20 && x.kg <= 400,
+    days: (id, x) => date(id) && x.d === id && Array.isArray(x.items) && x.items.every(i => okIt(i) && A.MOM.some(m => m[0] === i.m) && typeof i.id === 'string'), sport: (id, x) => date(id) && x.d === id && Array.isArray(x.s) && x.s.every(s => s && typeof s === 'object' && typeof s.id === 'string' && nb(s.min) && s.min > 0 && [s.kcal, s.plus].every(v => v === undefined || nb(v)) && (s.n === undefined || typeof s.n === 'string')),
+    weights: (id, x) => date(id) && nb(x.kg) && x.kg >= 20 && x.kg <= 400,
     foods: (id, x) => typeof x.n === 'string' && okV(x.v), meals: (id, x) => typeof x.n === 'string' && Array.isArray(x.items) && x.items.every(okIt), settings: id => ['profil', 'deco', 'divers'].includes(id),
   };
   // Lit un fichier de sauvegarde : renvoie ce qu'il contient, ou null si ce n'en est pas un. Les documents abîmés sont écartés.
   A.lireSauvegarde = txt => {
     let j; try { j = JSON.parse(String(txt).replace(/^\ufeff/, '')); } catch { return null; }
-    if (!j || j.app !== SIGNE || !j.docs || typeof j.docs !== 'object') return null; const docs = {}, n = { days: 0, weights: 0, foods: 0, meals: 0, settings: 0 }; let perdus = 0;
-    for (const [p, x] of Object.entries(j.docs)) { const m = /^(days|weights|foods|meals|settings)\/([\w\-.~:@+]{1,200})$/.exec(p); if (m && x && typeof x === 'object' && bon[m[1]](m[2], x)) { docs[p] = x; n[m[1]]++; } else perdus++; }
+    if (!j || j.app !== SIGNE || !j.docs || typeof j.docs !== 'object') return null; const docs = {}, n = { days: 0, sport: 0, weights: 0, foods: 0, meals: 0, settings: 0 }; let perdus = 0;
+    for (const [p, x] of Object.entries(j.docs)) { const m = /^(days|sport|weights|foods|meals|settings)\/([\w\-.~:@+]{1,200})$/.exec(p); if (m && x && typeof x === 'object' && bon[m[1]](m[2], x)) { docs[p] = x; n[m[1]]++; } else perdus++; }
     return { docs, n, perdus, date: date(j.date) ? j.date : null };
   };
   // Remet les documents en place, en une seule transaction. Renvoie l'état d'avant, pour pouvoir annuler.
@@ -4201,15 +4212,16 @@ ${FIN}`;
     if (!S.profil) return `<section class="note"><p><b>Règle ta cible en une minute.</b> Pour l’instant, l’app compte sur 2 000 kcal par jour.</p>${btn('objectif', 'Calculer ma cible', 'pri')}</section>`;
     if (!A.pose && jours >= 1 && !(x.poser > t)) return `<section class="note"><p><b>Garde l’app sous la main.</b> Ajoute-la à ton écran d’accueil, comme une vraie application.</p><div class="rowb">${btn('installer', 'Me montrer comment', 'pri')}${btn('tard', 'Plus tard', 'sec', 'poser', 5)}</div></section>`;
     if (jours >= 10 && vieux > 30 && !(x.rappel > t)) return `<section class="note"><p><b>${x.sauve ? `Ta dernière sauvegarde a ${vieux} jours.` : 'Tu n’as pas encore de sauvegarde.'}</b> Ton journal n’existe que sur ce téléphone. Garde une copie ailleurs.</p><div class="rowb">${btn('sauver', 'Sauvegarder', 'pri')}${btn('tard', 'Plus tard', 'sec', 'rappel', 14)}</div></section>`;
+    const niv = V.niveau(); if (niv) return niv;
     if (wd >= 7 && wd < 99) return `<section class="note"><p>Dernière pesée il y a ${wd} jours. Une par semaine suffit.</p><a class="sec" href="#poids">Me peser</a></section>`;
     return '';
   };
   V.journal = () => {
-    const d = U.date, t = A.today(), day = S.days[d], its = itemsOf(d), g = A.goal(), isT = d === t, tg = isT ? g.kcal : (day && day.c) || g.kcal, cnt = A.counted(day, g.kcal);
+    const d = U.date, t = A.today(), day = S.days[d], its = itemsOf(d), g = A.goal(), isT = d === t, gd = A.goalOf(d), tg = gd.kcal, cnt = A.counted(day, g.kcal);
     return `<div class="field"><div class="top">${btn('shift', ic('l') + '<span class="sr">Jour précédent</span>', 'ic', -1)}<label class="date"><strong>${esc(A.dName(d))}</strong><small>${esc(A.dLong(d))}</small><input type="date" id="pick" value="${d}" aria-label="Choisir un jour"></label>${btn('shift', ic('r') + '<span class="sr">Jour suivant</span>', 'ic', 1)}${btn('settings', ic('gear') + '<span class="sr">Réglages</span>', 'ic gear')}</div>${plate(its, tg)}</div>
-    ${V.macros(A.totals(its), g)}
+    ${V.macros(A.totals(its), gd)}
     ${isT && !S.profil ? conseil(t) : ''}
-    <div class="meals">${A.MOM.map(m => meal(m, d)).join('')}</div>
+    <div class="meals">${A.MOM.map(m => meal(m, d)).join('')}${V.sport(d)}</div>
     ${isT && S.profil ? conseil(t) : ''}
     ${its.length ? `<div class="dayfoot">${btn('dayNut', 'Vitamines, sel, sucres du jour', 'sec')}<label class="sw"><input type="checkbox" id="cnt" ${cnt ? 'checked' : ''}><span>${isT ? 'J’ai tout noté aujourd’hui' : 'Compter ce jour dans les moyennes'}</span></label></div>` : ''}`;
   };
@@ -4240,10 +4252,10 @@ ${FIN}`;
   };
   V.tendances = () => {
     const [from, to] = A.span(), g = A.goal(), P = A.period(S.days, from, to, g.kcal), Q = A.period(S.days, A.add(from, -U.per), A.add(from, -1), g.kcal), per = PER.find(p => p[0] === U.per)[1];
-    const gap = P.avg.kcal - g.kcal, title = !P.n ? (P.logged ? 'Pas encore de journée complète' : 'Rien de noté sur cette période') : Math.abs(gap) < 0.04 * g.kcal ? `${f(P.avg.kcal)} kcal par jour, pile dans ta cible` : `${f(P.avg.kcal)} kcal par jour, ${f(Math.abs(gap))} ${gap > 0 ? 'au-dessus de' : 'sous'} ta cible`;
+    const gap = P.avg.kcal - g.kcal - P.plus, title = !P.n ? (P.logged ? 'Pas encore de journée complète' : 'Rien de noté sur cette période') : Math.abs(gap) < 0.04 * g.kcal ? `${f(P.avg.kcal)} kcal par jour, pile dans ta cible` : `${f(P.avg.kcal)} kcal par jour, ${f(Math.abs(gap))} ${gap > 0 ? 'au-dessus de' : 'sous'} ta cible`;
     const head = `<div class="field coinq">${V.coin()}<h1>${title}</h1><p>${P.n ? `${plur(P.n, 'journée complète', 'journées complètes')} sur ${P.dates.length}, dont ${f(P.on)} sans dépasser la cible${Q.n >= 3 ? `. ${A.sign(P.avg.kcal - Q.avg.kcal)} kcal par rapport à la période précédente` : ''}.` : 'Note quelques repas, les analyses se construisent toutes seules. La journée en cours ne compte pas encore.'}</p>
       <div class="segs" role="group" aria-label="Période">${PER.map(([n, l]) => `<button data-a="per" data-x="${n}" aria-pressed="${U.per === n}">${l}</button>`).join('')}</div><div class="nav2">${btn('off', ic('l') + '<span class="sr">Période précédente</span>', 'ic', 1)}<span>${from.slice(0, 4) === to.slice(0, 4) ? A.dShort(from) : A.dFull(from)} – ${A.dFull(to)}</span>${U.off ? btn('off', ic('r') + '<span class="sr">Période suivante</span>', 'ic', -1) : '<i class="ic"></i>'}</div></div>`;
-    if (!P.logged) return head;
+    if (!P.logged) return head + V.sportBilan(from, to);
     const data = U.per <= 30 ? P.rows.map(r => ({ lab: U.per === 7 ? new Intl.DateTimeFormat('fr-FR', { weekday: 'short' }).format(A.day(r.d)).replace('.', '') : String(+r.d.slice(8)), v: r.has ? r.t.kcal : null, soft: r.has && !r.ok, open: r.has ? r.d : null, read: r.has ? `${A.dMed(r.d)} : ${f(r.t.kcal)} kcal${r.t.imp ? ' (importé)' : ''}, ${r.ok ? A.sign(r.t.kcal - r.tg) + ' par rapport à la cible' : r.d === A.today() ? 'en cours' : 'journée incomplète'}` : `${A.dMed(r.d)} : rien de noté` }))
       : A.bucket(P.rows, U.per === 90 ? 'week' : 'month').map(b => ({ lab: U.per === 90 ? A.dShort(b.d).replace('.', '') : A.dMonth(b.d).replace('.', ''), v: b.v, read: b.v ? `${U.per === 90 ? 'Semaine du ' + A.dShort(b.d) : new Intl.DateTimeFormat('fr-FR', { month: 'long', year: 'numeric' }).format(A.day(b.d))} : ${f(b.v)} kcal par jour en moyenne, ${plur(b.n, 'jour')}` : `${A.dShort(b.d)} : pas de journée complète` }));
     A.charts.kcal = A.barChart(data, g.kcal, 'Cible');
@@ -4259,6 +4271,7 @@ ${FIN}`;
     ${P.nd ? `<section><h2>D’où viennent tes ${U.top === 'kcal' ? 'calories' : A.NUT[U.top][0].toLowerCase()}</h2><div class="chips">${['kcal', 'p', 'sat', 'suc', 'sel', 'fib'].map(k => `<button class="chip" data-a="top" data-x="${k}" aria-pressed="${U.top === k}">${k === 'kcal' ? 'Calories' : A.NUT[k][0]}</button>`).join('')}</div><ol class="tops">${t10.map(x => `<li><button data-a="food" data-x="${esc(x.id)}"><span>${esc(x.n)}</span><b>${f((x.tot[U.top] / tot) * 100)} %</b><u><s style="width:${(x.tot[U.top] / t10[0].tot[U.top]) * 100}%"></s></u><i>${plur(x.times, 'fois', 'fois')}, ${f(x.tot[U.top], U.top === 'sel' ? 1 : 0)} ${A.NUT[U.top][1]} au total</i></button></li>`).join('')}</ol></section>
     ${V.pnns(P)}` : ''}
     ${P.dates.length > 7 ? `<section><h2>Régularité</h2><div class="chart" data-c="cal"></div><ul class="leg2"><li><i class="c1"></i>bien en dessous</li><li><i class="c2"></i>en dessous</li><li><i class="c3"></i>dans la cible</li><li><i class="c4"></i>au-dessus</li><li><i class="c5"></i>bien au-dessus</li><li><i class="c0"></i>non compté</li></ul><p class="read" id="r-cal"></p></section>` : ''}
+    ${V.sportBilan(from, to)}
     ${P.nd ? `<section><details><summary>Vitamines, minéraux, sel et sucres</summary><p class="fine">En moyenne par jour.</p>${V.nutRows(P.avg, S.profil, g.kcal, g)}</details></section>` : ''}
     <section><details><summary>Tous les chiffres</summary><div class="scroll"><table><thead><tr><th>Jour</th><th>kcal</th><th>Prot.</th><th>Gluc.</th><th>Lip.</th><th>Fibres</th><th>Sel</th></tr></thead><tbody>${P.rows.filter(r => r.has).reverse().slice(0, 120).map(r => `<tr><td>${A.dMed(r.d)}</td>${['kcal', 'p', 'g', 'l', 'fib'].map(k => `<td>${f(r.t.imp && k !== 'kcal' ? null : r.t[k])}</td>`).join('')}<td>${f(r.t.imp ? null : r.t.sel, 1)}</td></tr>`).join('')}</tbody></table></div></details></section>`;
   };
@@ -4273,7 +4286,7 @@ ${FIN}`;
     return `<div class="field coinq">${V.coin()}<h1>${title}</h1><div class="kg">${btn('kg', '−', 'rnd', -0.1)}<label><input id="kg" inputmode="decimal" value="${f(kg, 1)}" aria-label="Poids en kilogrammes"><span>kg</span></label>${btn('kg', '+', 'rnd', 0.1)}</div><div class="kgs"><input type="date" id="kg-d" value="${t}" max="${t}" aria-label="Date de la pesée">${btn('saveKg', 'Enregistrer', 'pri')}</div></div>
     ${last ? `<section><h2>Tendance : ${f(last.t, 1)} kg</h2>${ws.length > 1 ? `<div class="chips">${[[30, '30 jours'], [90, '3 mois'], [365, '1 an'], [0, 'Tout']].map(([n, l]) => `<button class="chip" data-a="wper" data-x="${n}" aria-pressed="${U.wper === n}">${l}</button>`).join('')}</div><div class="chart" data-c="kg"></div><p class="read" id="r-kg"><span>Les points sont tes pesées, le trait lisse les variations d’eau. Fie-toi au trait.</span></p>` : '<p>La courbe apparaît à la deuxième pesée. Pèse-toi le matin, à jeun, une à sept fois par semaine.</p>'}</section>
     <section class="stats"><div><span>Rythme actuel</span><b>${rate == null ? '–' : A.sign(rate, 2) + ' kg'}</b><p>${rate == null ? 'Il faut 4 pesées sur 10 jours au moins.' : 'par semaine, sur 28 jours'}</p></div><div><span>But</span><b>${p && p.but ? f(p.but, 1) + ' kg' : p && p.maintien ? 'Stable' : '–'}</b><p>${left == null ? (p && p.maintien ? 'Garder ton poids actuel.' : 'À définir dans les réglages.') : left <= 0.1 ? 'Atteint. La cible passe au maintien.' : `encore ${f(left, 1)} kg${real ? `. À ce rythme : ${real}` : plan ? `. Au rythme prévu : ${plan}` : ''}`}</p></div></section>` : `<section class="note"><p>Pèse-toi le matin, à jeun, une à sept fois par semaine. La courbe et la projection apparaissent dès les premières mesures.</p></section>`}
-    <section><h2>Ta vraie dépense</h2>${td.ready ? `<p class="hero">${f(td.v)} <small>kcal par jour, à ${f(td.err)} près</small></p><p>Calcul : ${f(td.mean)} kcal mangées en moyenne et ${A.sign(td.slope * 7, 2)} kg par semaine. La formule théorique donnait ${f(g.formula)} kcal.</p>${p && Math.abs((p.depense || g.formula) - td.v) >= 40 ? btn('useTdee', 'Baser ma cible sur cette valeur', 'pri', td.v) : `<p class="okk">${ic('ok')}Ta cible en tient déjà compte.</p>`}` : td.odd ? `<p>Tes apports et ton poids ne racontent pas la même chose (${f(td.v)} kcal calculées). Le plus souvent, des repas ou des boissons manquent au journal, ou le poids bouge à cause de l’eau.</p>` : `<p>L’app compare ce que tu manges à l’évolution de ton poids pour trouver ta dépense réelle, plus fiable qu’une formule.</p><div class="prog"><span>Journées complètes <b>${Math.min(td.jours, 10)}/10</b></span><u><s style="width:${Math.min(100, td.jours * 10)}%"></s></u><span>Pesées sur 10 jours ou plus <b>${Math.min(td.pesees, 4)}/4</b></span><u><s style="width:${Math.min(100, td.pesees * 25)}%"></s></u></div>${g.ok ? `<p class="fine">En attendant, estimation par formule : ${f(g.tdee)} kcal.</p>` : ''}`}</section>
+    <section><h2>Ta vraie dépense</h2>${td.ready ? `<p class="hero">${f(td.v)} <small>kcal par jour, à ${f(td.err)} près</small></p><p>Calcul : ${f(td.mean)} kcal mangées en moyenne et ${A.sign(td.slope * 7, 2)} kg par semaine. La formule théorique donnait ${f(g.formula)} kcal.${Object.keys(S.sport).length ? ' Ton sport est déjà dedans.' : ''}</p>${p && Math.abs((p.depense || g.formula) - td.v) >= 40 ? btn('useTdee', 'Baser ma cible sur cette valeur', 'pri', td.v) : `<p class="okk">${ic('ok')}Ta cible en tient déjà compte.</p>`}` : td.odd ? `<p>Tes apports et ton poids ne racontent pas la même chose (${f(td.v)} kcal calculées). Le plus souvent, des repas ou des boissons manquent au journal, ou le poids bouge à cause de l’eau.</p>` : `<p>L’app compare ce que tu manges à l’évolution de ton poids pour trouver ta dépense réelle, plus fiable qu’une formule.</p><div class="prog"><span>Journées complètes <b>${Math.min(td.jours, 10)}/10</b></span><u><s style="width:${Math.min(100, td.jours * 10)}%"></s></u><span>Pesées sur 10 jours ou plus <b>${Math.min(td.pesees, 4)}/4</b></span><u><s style="width:${Math.min(100, td.pesees * 25)}%"></s></u></div>${g.ok ? `<p class="fine">En attendant, estimation par formule : ${f(g.tdee)} kcal.</p>` : ''}`}</section>
     ${ws.length ? `<section><details><summary>Toutes les pesées (${ws.length})</summary><ul class="wl">${ws.slice().reverse().slice(0, 200).map(w => `<li><span>${A.dFull(w.d)}</span><b>${f(w.kg, 1)} kg</b>${btn('delKg', ic('x') + '<span class="sr">Supprimer</span>', 'ic', w.d)}</li>`).join('')}</ul></details></section>` : ''}`;
   };
 
@@ -4291,7 +4304,7 @@ ${FIN}`;
 
   // ---------- Réponse de l'IA, à vérifier avant d'ajouter ----------
   V.card = c => {
-    const t = A.totals(c.items), left = A.goal().kcal - A.totals(itemsOf(c.d)).kcal - t.kcal;
+    const t = A.totals(c.items), left = A.goalOf(c.d).kcal - A.totals(itemsOf(c.d)).kcal - t.kcal;
     return `<ul class="pcard">${c.items.map((i, n) => `<li><div class="nm">${btn('cardItem', esc(i.n), 'link', n)}<small>${[i.por, SRC[i.src], i.note].filter(Boolean).map(esc).join(', ')}</small>${i.low ? '<em class="chk">à vérifier</em>' : ''}</div><div class="step">${btn('cardG', '−', '', n, -1)}<label><input inputmode="decimal" data-f="cardG" data-y="${n}" id="cg-${n}" value="${f(i.g, 1)}" aria-label="Grammes de ${esc(i.n)}"><span>g</span></label>${btn('cardG', '+', '', n, 1)}</div><b>${f(A.val(i, 'kcal'))}</b>${btn('cardDel', ic('x') + `<span class="sr">Retirer ${esc(i.n)}</span>`, 'ic', n)}</li>`).join('')}</ul>
       <p class="tot"><span>Total</span><b>${f(t.kcal)} kcal</b></p><p class="after${left < 0 ? ' neg' : ''}">${left >= 0 ? `Il te resterait ${f(left)} kcal` : `Tu serais ${f(-left)} kcal au-dessus`}${c.d === A.today() ? ' aujourd’hui' : ' ce jour-là'}.</p>`;
   };
@@ -4302,6 +4315,92 @@ ${FIN}`;
     return `${A.decor.bandeau(z.t, u)}${un(j.a)}${j.b ? un(j.b) : ''}${j.reste.length ? `<h3>Aussi ce jour-là</h3>${j.reste.map(e => `<p><b>${esc(e.t)}.</b> ${esc(e.x)}</p>`).join('')}` : ''}${j.saison ? `<h3>Dehors en ce moment</h3><p>${esc(j.saison.x)}</p>` : ''}
       <h3>Bientôt</h3><ul class="list">${A.alm.suite(d, 6).map(x => `<li><button class="item" data-a="fete" data-x="${x.d}"><span class="nm">${esc(x.t)}<small>${A.dLong(x.d)}${x.d.slice(0, 4) !== d.slice(0, 4) ? ' ' + x.d.slice(0, 4) : ''}</small></span></button></li>`).join('')}</ul>`;
   };
+})();</script>
+<script>// Sport : séances notées à part des repas. Elles ne changent pas la cible, qui comprend déjà l'activité habituelle.
+// Seule une longue séance (90 minutes ou plus) permet d'ajouter la moitié des calories actives, si la personne le demande.
+(function () {
+  const A = globalThis.A, S = A.S, U = A.U, V = A.V, f = A.f, esc = A.esc, ic = A.ic, btn = A.btn, $ = id => document.getElementById(id);
+  // [nom, intensité en MET] : valeurs prudentes, utilisées seulement si la montre n'a pas donné de chiffre
+  A.SPORTS = { marche: ['Marche', 3.5], course: ['Course', 9], velo: ['Vélo', 5.5], nat: ['Natation', 5.5], muscu: ['Musculation', 4], rando: ['Randonnée', 5], cours: ['Gym ou cours', 5], yoga: ['Yoga, Pilates', 2.5], ballon: ['Ballon, raquette', 6.5], danse: ['Danse', 5], ski: ['Ski', 5], jardin: ['Jardinage', 3.5], autre: ['Autre', 4] };
+  const LONG = 90, MINI = 400, COURT = 5;
+  A.dur = m => { m = Math.round(m); return m < 60 ? `${m} min` : `${Math.floor(m / 60)} h${m % 60 ? ' ' + String(m % 60).padStart(2, '0') : ''}`; };
+  A.sportNom = s => s.n || (A.SPORTS[s.k] || A.SPORTS.autre)[0];
+  A.seances = d => (S.sport[d] || {}).s || [];
+  A.extra = d => A.seances(d).reduce((n, s) => n + (s.plus || 0), 0);
+  // Cible d'un jour précis : celle du moment ou celle gardée avec la journée, plus ce qui a été ajouté pour une longue séance (en glucides)
+  A.goalOf = d => { const g = A.goal(), day = S.days[d], x = A.extra(d); return { ...g, kcal: (d === A.today() ? g.kcal : (day && day.c) || g.kcal) + x, g: g.g + Math.round(x / 4) }; };
+  A.actives = s => (s.kcal > 0 ? s.kcal : ((A.SPORTS[s.k] || A.SPORTS.autre)[1] - 1) * (A.weightNow() || 70) * (s.min / 60));
+  A.demi = s => { if (!(s.min >= LONG)) return 0; const k = A.actives(s); return k >= MINI ? Math.round(k / 20) * 10 : 0; };
+  const tous = (from, to) => Object.keys(S.sport).filter(d => d >= from && d <= to).sort().flatMap(d => A.seances(d).map(s => ({ ...s, d })));
+  A.sportTxt = (from, to) => tous(from, to).map(s => `${s.d}|${A.sportNom(s)}|${s.min} min${s.kcal ? `|${s.kcal} kcal actives selon la montre` : ''}${s.plus ? `|+${s.plus} kcal ajoutées à la cible ce jour-là` : ''}`);
+
+  // ---------- Journal ----------
+  V.sport = d => {
+    const l = A.seances(d), t = A.today(), x = A.extra(d); if (d > t && !l.length) return '';
+    return `<section class="meal sport" id="m-sport"><header><h2>Sport</h2>${l.length > 1 ? `<b>${A.dur(l.reduce((n, s) => n + s.min, 0))}</b>` : ''}${d <= t ? btn('sport', ic('plus') + '<span class="sr">Ajouter du sport</span>', 'ic add', '', d) : ''}</header>${l.length ? `<ul>${l.map(s => `<li><button class="item" data-a="sport" data-x="${esc(s.id)}" data-y="${d}"><span class="nm">${esc(A.sportNom(s))}${s.kcal ? `<small>${f(s.kcal)} kcal actives</small>` : ''}</span><b>${A.dur(s.min)}</b></button></li>`).join('')}</ul><p class="fine">${x ? `${f(x)} kcal ajoutées à ta cible pour ${l.filter(s => s.plus).length > 1 ? 'tes longues séances' : 'ta longue séance'}.` : 'Déjà compris dans ta cible : tes calories restantes ne changent pas.'}</p>` : ''}</section>`;
+  };
+  // Réglé sur « Sédentaire » mais du sport noté au moins deux fois par semaine depuis trois semaines : on propose le niveau juste au-dessus
+  const SEANCES = 6, JOURS = 21;
+  V.niveau = () => {
+    const p = S.profil, t = A.today(), kg = A.weightNow(); if (!p || p.act !== A.ACT[0][0] || p.depense || p.kcalManuel || p.nivNon > t) return '';
+    const n = tous(A.add(t, 1 - JOURS), t).filter(s => s.min >= 20).length, a = A.goal().kcal, b = A.targets({ ...p, act: A.ACT[1][0] }, kg).kcal; if (n < SEANCES || b <= a) return '';
+    return `<section class="note"><p><b>Tu bouges plus que prévu.</b> ${n} séances notées en trois semaines, alors que ton activité est réglée sur « ${A.ACT[0][1]} ». Avec « ${A.ACT[1][1]} », ta cible passerait de ${f(a)} à ${f(b)} kcal.</p><div class="rowb">${btn('niveau', 'Corriger', 'pri', 1)}${btn('niveau', 'Laisser ainsi', 'sec', 0)}</div></section>`;
+  };
+
+  // ---------- Tendances ----------
+  V.sportBilan = (from, to) => {
+    const t = A.today(), first = Object.keys(S.sport).sort()[0]; if (!first) return ''; const a = first > from ? first : from, b = to < t ? to : t; if (a > b) return '';
+    const l = tous(a, b); if (!l.length) return '<section><h2>Sport</h2><p>Aucune séance notée sur cette période.</p></section>';
+    const jours = A.diff(a, b) + 1, wk = Math.max(1, jours / 7), min = l.reduce((n, s) => n + s.min, 0), oms = l.reduce((n, s) => { const m = (A.SPORTS[s.k] || A.SPORTS.autre)[1]; return n + s.min * (m >= 6 ? 2 : m >= 3 ? 1 : 0); }, 0) / wk, by = {}, plus = l.filter(s => s.plus);
+    for (const s of l) { const k = A.sportNom(s), x = (by[k] ||= { n: 0, min: 0 }); x.n++; x.min += s.min; } const top = Object.entries(by).sort((x, y) => y[1].min - x[1].min).slice(0, 8);
+    return `<section><h2>Sport : ${jours < 7 ? A.dur(min) : A.dur(Math.max(5, Math.round(min / wk / 5) * 5)) + ' par semaine'}</h2><p>${A.plur(l.length, 'séance')} ${jours > 1 ? `du ${A.dShort(a)} au` : 'le'} ${A.dFull(b)}.${oms >= 150 ? '' : ` L’OMS conseille au moins 150 minutes par semaine, l’effort intense comptant double. Tu es à ${f(oms)}.`}</p>${oms >= 150 ? `<p class="okk">${ic('ok')}<span>Tu atteins le repère de l’OMS, 150 minutes par semaine.</span></p>` : ''}
+      <ul class="tops">${top.map(([n, x]) => `<li class="lg"><span>${esc(n)}</span><b>${A.dur(x.min)}</b><u><s style="width:${(x.min / top[0][1].min) * 100}%"></s></u><i>${A.plur(x.n, 'séance')}</i></li>`).join('')}</ul>${plus.length ? `<p>${f(plus.reduce((n, s) => n + s.plus, 0))} kcal ajoutées à ta cible, pour ${A.plur(plus.length, 'longue séance', 'longues séances')}.</p>` : ''}<p class="fine">Le sport noté est déjà compris dans ta cible${plus.length ? ', sauf ces ajouts' : ''}.</p></section>`;
+  };
+
+  // ---------- Fenêtre d'ajout ----------
+  const nombre = id => { const v = parseFloat(String($(id) ? $(id).value : '').replace(/[\s\u202f\u00a0]/g, '').replace(',', '.')); return v > 0 ? Math.round(v) : 0; };
+  const recents = () => tous(A.add(A.today(), -60), A.today()).reverse();
+  const duree = k => (recents().find(s => s.k === k) || { min: k === 'marche' || k === 'yoga' ? 30 : 45 }).min;
+  const lue = () => { const k = (document.querySelector('#sp input[name=sp-t]:checked') || {}).value || 'autre', n = k === 'autre' ? $('sp-n').value.trim() : '', kcal = nombre('sp-k'); return { k, min: nombre('sp-m'), ...(n ? { n } : {}), ...(kcal ? { kcal } : {}) }; };
+  const info = s => {
+    const x = A.demi(s); if (!x) return `<p class="fine">Tes calories restantes ne changent pas. Ton activité habituelle est déjà comprise dans ta cible.</p>`;
+    return `<div class="long"><p><b>Longue séance.</b> Pour bien récupérer, tu peux ajouter à ta cible la moitié des calories actives${s.kcal ? '' : ' (estimées avec ton poids)'}. La moitié seulement : les montres comptent souvent trop.</p><label class="sw"><input type="checkbox" id="sp-p"${U.sp.plus ? ' checked' : ''}><span>Ajouter ${f(x)} kcal à ma cible</span></label></div>`;
+  };
+  // Relit la fenêtre à chaque frappe : durée habituelle du sport choisi, et proposition pour une longue séance
+  A.upSport = t => {
+    if (!$('sp')) return; if (t && t.id === 'sp-p') { U.sp.plus = t.checked; return; } if (t && t.id === 'sp-m') U.sp.touche = 1;
+    if (t && t.name === 'sp-t') { $('sp-nw').hidden = t.value !== 'autre'; if (!U.sp.touche && !U.sp.id) $('sp-m').value = duree(t.value); }
+    const h = info(lue()); if ($('sp-i')._h !== h) $('sp-i').innerHTML = $('sp-i')._h = h;
+  };
+  // Branche la fenêtre et ses boutons sur l'app
+  A.sportApp = ({ show, close, toast, fail }) => {
+    const noter = async (d, fn) => { try { await A.editSport(d, fn); return true; } catch (e) { fail(e); return false; } };
+    const ouvrir = ({ d, id }) => {
+      const s0 = id && A.seances(d).find(s => s.id === id); if (id && !s0) return close();
+      const freq = {}; for (const s of recents()) freq[s.k] = (freq[s.k] || 0) + 1; const ks = Object.keys(A.SPORTS).sort((a, b) => (freq[b] || 0) - (freq[a] || 0)), s = s0 || { k: ks[0], min: duree(ks[0]) };
+      const liste = ks.filter(k => k !== 'autre').concat('autre');
+      U.sp = { d, id: s0 ? id : null, plus: !!s.plus, touche: 0 };
+      show(s0 ? 'Modifier la séance' : 'Ajouter du sport', `<div id="sp">${d !== A.today() ? `<p class="fine">${esc(A.dLong(d).replace(/^./, c => c.toUpperCase()))}</p>` : ''}<div class="types" role="radiogroup" aria-label="Sport">${liste.map((k, i) => `<label${i >= COURT && k !== s.k ? ' hidden' : ''}><input type="radio" name="sp-t" value="${k}"${k === s.k ? ' checked' : ''}><span>${A.SPORTS[k][0]}</span></label>`).join('')}${btn('sportPlus', 'Plus…', 'link')}</div>
+        <label class="fl w" id="sp-nw"${s.k === 'autre' ? '' : ' hidden'}><span>Quel sport ?</span><input id="sp-n" maxlength="40" value="${esc(s.n || '')}" placeholder="Escalade, aviron…"></label>
+        <h3>Durée</h3><div class="kg small">${btn('sportPas', '−', 'rnd', -5)}<label><input id="sp-m" inputmode="numeric" value="${s.min}" aria-label="Durée en minutes"><span>min</span></label>${btn('sportPas', '+', 'rnd', 5)}</div><div class="chips">${[20, 30, 45, 60, 90, 120].map(m => btn('sportMin', A.dur(m), 'chip', m)).join('')}</div>
+        <h3>Montre, facultatif</h3><label class="fl"><span>Calories actives</span><input id="sp-k" inputmode="numeric" value="${s.kcal || ''}" placeholder="–"><i>kcal</i></label><p class="fine">Les calories « actives », pas le total, qui compte aussi le repos. Si tu ne les trouves pas, laisse vide.</p>
+        <div id="sp-i" aria-live="polite">${info(s)}</div><div class="rowb">${btn('sportOk', 'Enregistrer', 'pri')}${s0 ? btn('sportNon', 'Supprimer', 'sec bad') : ''}</div>${S.ai && !s0 ? '<p class="fine">Tu peux aussi l’écrire à Claude, ou lui envoyer une photo de ta montre.</p>' : ''}</div>`, 'sport', { d, id });
+    };
+    const pas = v => { $('sp-m').value = Math.min(1440, Math.max(1, v)); A.upSport($('sp-m')); };
+    return { ouvrir, act: {
+      sport: (id, d) => ouvrir({ d, id }), sportPlus: () => { const l = [...document.querySelectorAll('#sp .types label[hidden]')]; for (const x of l) x.hidden = false; document.querySelector('#sp .types .link').hidden = true; if (l[0]) l[0].querySelector('input').focus({ preventScroll: true }); }, sportMin: m => pas(+m), sportPas: n => { const v = nombre('sp-m'); pas(+n < 0 ? Math.max(5, (Math.ceil(v / 5) - 1) * 5) : (Math.floor(v / 5) + 1) * 5); },
+      sportOk: async () => {
+        const x = lue(), { d, id, plus } = U.sp, avant = A.seances(d); if (!(x.min >= 1 && x.min <= 1440)) return toast('Indique la durée en minutes.'); if (x.kcal && x.kcal / x.min > 20) return toast('C’est trop de calories pour cette durée. Vérifie les deux nombres.');
+        const demi = A.demi(x), s = { id: id || A.uid(), ...x, ...(plus && demi ? { plus: demi } : {}) }; if (!(await noter(d, l => (id ? l.map(o => (o.id === id ? s : o)) : [...l, s])))) return;
+        close(); toast(s.plus ? `Noté. ${f(s.plus)} kcal ajoutées à ta cible` : `Noté : ${A.sportNom(s)}, ${A.dur(s.min)}`, { undo: () => noter(d, () => avant) });
+      },
+      sportNon: async () => { const { d, id } = U.sp, avant = A.seances(d); if (!(await noter(d, l => l.filter(s => s.id !== id)))) return; close(); toast('Séance supprimée', { undo: () => noter(d, () => avant) }); },
+      niveau: oui => { const p = S.profil; if (+oui) { A.saveProfil({ ...p, act: A.ACT[1][0] }); toast(`Nouvelle cible : ${f(A.goal().kcal)} kcal par jour`, { undo: () => A.saveProfil(p) }); } else A.saveProfil({ ...p, nivNon: A.add(A.today(), 60) }); },
+    } };
+  };
+  // Lignes pour l'export vers un tableur, à la suite des repas du même jour
+  A.sportCsv = (q, vides) => tous('0000', '9999').map(s => [q(s.d), q(''), q('Sport'), q(`${A.sportNom(s)}, ${A.dur(s.min)}${s.kcal ? `, ${s.kcal} kcal actives` : ''}`), ...Array(vides).fill('')].join(';'));
+  A.parJour = L => [L[0], ...L.slice(1).sort((a, b) => { const x = a.slice(0, 12), y = b.slice(0, 12); return x < y ? -1 : x > y ? 1 : 0; })];
 })();</script>
 <script>// Interactions : navigation, feuilles, ajout, pont vers une IA, réglages. Un seul écouteur de clics, aiguillé par data-a.
 (function () {
@@ -4479,7 +4578,7 @@ ${FIN}`;
     show('Mon objectif', `<form id="set"><div class="rads">${rad('obj', 'perte', 'Perdre du poids', !p.maintien)}${rad('obj', 'maintien', 'Garder mon poids', p.maintien, 'et mieux comprendre ce que je mange')}</div><h3>Toi</h3><div class="segs">${rad('sexe', 'f', 'Femme', p.sexe === 'f')}${rad('sexe', 'h', 'Homme', p.sexe === 'h')}</div>
       <label class="fl"><span>Année de naissance</span><input id="s-an" inputmode="numeric" value="${p.naissance || ''}" placeholder="1990"></label><label class="fl"><span>Taille</span><input id="s-ta" inputmode="numeric" value="${p.taille || ''}" placeholder="172"><i>cm</i></label>
       ${S.weights.length ? `<p class="fine">Poids de tendance : ${f(w, 1)} kg.</p>` : `<label class="fl"><span>Poids actuel</span><input id="s-kg" inputmode="decimal" value="${p.poids0 ? f(p.poids0, 1) : ''}" placeholder="80"><i>kg</i></label>`}<label class="fl perte"><span>Poids visé</span><input id="s-but" inputmode="decimal" value="${p.but ? f(p.but, 1) : ''}" placeholder="72"><i>kg</i></label>
-      <h3>Au quotidien</h3><div class="rads">${A.ACT.map(([v, n, s]) => rad('act', v, n, (p.act || 1.4) === v, s)).join('')}</div><h3 class="perte">Rythme de perte</h3><div class="segs perte">${RY.map(([v, n]) => rad('ry', v, n, (p.rythme || 0.25) === v, f(v, 2) + ' kg/sem.')).join('')}</div>
+      <h3>Au quotidien</h3><div class="rads">${A.ACT.map(([v, n, s]) => rad('act', v, n, (p.act || 1.4) === v, s)).join('')}</div><p class="fine">Compte ici ton sport habituel. Les séances notées dans le journal ne s’ajoutent pas à ta cible.</p><h3 class="perte">Rythme de perte</h3><div class="segs perte">${RY.map(([v, n]) => rad('ry', v, n, (p.rythme || 0.25) === v, f(v, 2) + ' kg/sem.')).join('')}</div>
       <div id="s-prev" class="prev" aria-live="polite"></div>
       <details${p.kcalManuel || p.depense ? ' open' : ''}><summary>Options avancées</summary><label class="fl"><span>Cible imposée</span><input id="s-man" inputmode="numeric" value="${p.kcalManuel || ''}" placeholder="auto"><i>kcal</i></label>${p.depense ? `<label class="sw"><input type="checkbox" id="s-dep" checked><span>Utiliser ma dépense mesurée (${f(p.depense)} kcal)</span></label>` : ''}</details>
       <div class="rowb plein">${btn('saveSet', 'Enregistrer', 'pri')}</div></form>`, 'objectif'); prev();
@@ -4497,14 +4596,15 @@ ${FIN}`;
   const nomSauve = () => `mon-assiette-sauvegarde-${A.today()}.txt`, partage = () => { try { return !!(navigator.canShare && navigator.canShare({ files: [new File(['x'], 'x.txt', { type: 'text/plain' })] })); } catch { return false; } };
   const restaurer = async x => {
     if (!x) return; let j; try { j = A.lireSauvegarde(await x.text()); } catch { j = null; } if (!j || !Object.keys(j.docs).length) return toast('Ce fichier n’est pas une sauvegarde de Mon assiette.');
-    const n = Object.keys(S.days).length; U.rest = j; show('Restaurer ?', `<p>Cette sauvegarde${j.date ? ` du ${A.dFull(j.date)}` : ''} contient ${A.plur(j.n.days, 'jour noté', 'jours notés')} et ${A.plur(j.n.weights, 'pesée')}.</p>${j.perdus ? `<p class="warn">${ic('warn')}${A.plur(j.perdus, 'élément illisible sera ignoré', 'éléments illisibles seront ignorés')}.</p>` : ''}${n ? `<p>Pour les jours présents des deux côtés, la sauvegarde remplacera ce qui est sur ce téléphone. Les autres jours restent.</p>` : ''}<div class="rowb plein">${btn('restaurer', 'Restaurer', 'pri')}${btn('close', 'Annuler', 'link')}</div>`);
+    const n = Object.keys(S.days).length; U.rest = j; show('Restaurer ?', `<p>Cette sauvegarde${j.date ? ` du ${A.dFull(j.date)}` : ''} contient ${A.plur(j.n.days, 'jour noté', 'jours notés')}${j.n.sport ? `, ${A.plur(j.n.sport, 'jour de sport', 'jours de sport')}` : ''} et ${A.plur(j.n.weights, 'pesée')}.</p>${j.perdus ? `<p class="warn">${ic('warn')}${A.plur(j.perdus, 'élément illisible sera ignoré', 'éléments illisibles seront ignorés')}.</p>` : ''}${n ? `<p>Pour les jours présents des deux côtés, la sauvegarde remplacera ce qui est sur ce téléphone. Les autres jours restent.</p>` : ''}<div class="rowb plein">${btn('restaurer', 'Restaurer', 'pri')}${btn('close', 'Annuler', 'link')}</div>`);
   };
 
   // ---------- Actions ----------
   const readFood = id => { const v = {}; for (const k of A.COLS) { const e = $('v-' + k), x = e ? parse(e.value) : null; if (x != null && x >= 0) v[k] = x; } const n = $('v-n').value.trim(); if (!n) { toast('Donne un nom à cet aliment.'); return null; } if (v.kcal == null && (v.p != null || v.g != null || v.l != null)) v.kcal = Math.round(4 * (v.p || 0) + 4 * (v.g || 0) + 9 * (v.l || 0) + 7 * (v.alc || 0)); if (v.kcal == null) { toast('Indique au moins les calories.'); return null; } if (v.kcal > 902) { toast('Plus de 900 kcal pour 100 g, c’est impossible. Vérifie les valeurs.'); return null; }
     const y = U.ed || {}, base = id ? S.foods[id] || {} : {}, changed = !id || JSON.stringify(v) !== JSON.stringify(y.v); return { uses: 0, por: [], mom: {}, al: [], ...base, id: id || 'p-' + A.slug(n) + '-' + A.uid().slice(-4), n, cat: $('v-cat').value, pg: parse($('v-pg').value) || 100, v, src: changed ? 'p' : y.src || 'p' }; };
+  const sport = A.sportApp({ show, close, toast, fail }); openers.sport = sport.ouvrir;
   const act = {
-    close, retry: A.retry, settings: () => openers.settings(), objectif: () => openers.objectif(), donnees: () => openers.donnees(), installer: () => openers.installer(), fete: d => openers.fete(d),
+    ...sport.act, close, retry: A.retry, settings: () => openers.settings(), objectif: () => openers.objectif(), donnees: () => openers.donnees(), installer: () => openers.installer(), fete: d => openers.fete(d),
     mesAliments: () => { close(); tab('aliments'); }, tard: (k, n) => A.saveDivers({ [k]: A.add(A.today(), +n) }), commencer: () => openers.objectif(),
     poser: async () => { if (!invite) return; const i = invite; invite = null; i.prompt(); try { await i.userChoice; } catch { /* fermé */ } close(); }, adresse: async () => toast((await copier(location.href.split('#')[0])) ? 'Adresse copiée' : 'Copie impossible. Recopie l’adresse affichée en haut.'),
     ajouter: () => { U.fait = []; openers.chooser({ mode: 'add', m: U.date === A.today() ? A.momentNow() : 'dej', d: U.date, title: U.date === A.today() ? 'Ajouter un repas' : 'Ajouter, ' + A.dShort(U.date) }); },
@@ -4541,7 +4641,7 @@ ${FIN}`;
     sauver: async () => { try { fichier(nomSauve(), await A.sauvegarde(), 'text/plain'); A.saveDivers({ sauve: A.today() }); toast('Fichier enregistré dans tes téléchargements'); } catch { fail(); } },
     envoyer: async () => { try { await navigator.share({ files: [new File([await A.sauvegarde()], nomSauve(), { type: 'text/plain' })], title: 'Sauvegarde de Mon assiette' }); A.saveDivers({ sauve: A.today() }); } catch (e) { if (!e || e.name !== 'AbortError') toast('Envoi impossible. Utilise « Enregistrer un fichier ».'); } },
     restaurer: async () => { const j = U.rest; U.rest = null; if (!j) return; try { const avant = await A.restaurer(j.docs); close(); U.date = A.today(); tab('journal'); toast('Sauvegarde restaurée', { undo: () => A.restaurer(avant, true).catch(fail) }); } catch { fail(); } },
-    csv: async () => { try { const x = { jours: Object.values(S.days) }, q = s => `"${String(s ?? '').replace(/^[=+\-@]/, "'$&").replace(/"/g, '""')}"`, n = v => (v == null ? '' : String(Math.round(v * 100) / 100).replace('.', ',')), L = [['Jour', 'Heure', 'Moment', 'Aliment', 'Grammes', ...A.COLS.map(k => `${A.NUT[k][0]} (${A.NUT[k][1]})`)].map(q).join(';')]; for (const d of x.jours.sort((a, b) => (a.d < b.d ? -1 : 1))) for (const i of d.items || []) L.push([q(d.d), q(i.t || ''), q(A.momName(i.m)), q(i.n), n(i.g), ...A.COLS.map(k => n(A.val(i, k)))].join(';')); fichier(`mon-assiette-${A.today()}.csv`, '\ufeff' + L.join('\r\n'), 'text/csv'); } catch (e) { fail(e); } },
+    csv: async () => { try { const x = { jours: Object.values(S.days) }, q = s => `"${String(s ?? '').replace(/^[=+\-@]/, "'$&").replace(/"/g, '""')}"`, n = v => (v == null ? '' : String(Math.round(v * 100) / 100).replace('.', ',')), L = [['Jour', 'Heure', 'Moment', 'Aliment', 'Grammes', ...A.COLS.map(k => `${A.NUT[k][0]} (${A.NUT[k][1]})`)].map(q).join(';')]; for (const d of x.jours.sort((a, b) => (a.d < b.d ? -1 : 1))) for (const i of d.items || []) L.push([q(d.d), q(i.t || ''), q(A.momName(i.m)), q(i.n), n(i.g), ...A.COLS.map(k => n(A.val(i, k)))].join(';')); L.push(...A.sportCsv(q, A.COLS.length + 1)); fichier(`mon-assiette-${A.today()}.csv`, '\ufeff' + A.parJour(L).join('\r\n'), 'text/csv'); } catch (e) { fail(e); } },
   };
   const iaRedraw = () => { const y = $('sheet-b').scrollTop; U.ia.m = choix('mia') || U.ia.m; openers.ia(); $('sheet-b').scrollTop = y; };
   // Demande au navigateur de ne pas effacer le journal quand la place manque
@@ -4549,7 +4649,7 @@ ${FIN}`;
   addEventListener('click', e => { const b = e.target.closest && e.target.closest('[data-a]'); if (!b) return; const fn = act[b.dataset.a]; if (fn) { e.preventDefault(); fn(b.dataset.x, b.dataset.y); } });
   addEventListener('click', e => { if (!(e.target.closest && e.target.closest('#ia-go'))) return; const q = iaPrete(); if (copie(q)) { iaCopiee(); setTimeout(() => U.ia && U.ia.copie && openers.ia(), 700); } else { e.preventDefault(); copier(q).then(ok => { if (!ok) return aLaMain(q); iaCopiee(); openers.ia(); open('https://claude.ai/new', '_blank', 'noopener'); }); } });
   addEventListener('submit', e => e.preventDefault());
-  addEventListener('input', e => { const t = e.target; if (t.id === 'ch-q') chList(); else if (t.id === 'food-q') { $('foods').innerHTML = V.foods(); main.scrollTop = 0; } else if (t.id === 'g') upG(); else if (t.id === 'kg') U.kg = parse(t.value); else if (t.closest && t.closest('#set')) prev(); });
+  addEventListener('input', e => { const t = e.target; if (t.id === 'ch-q') chList(); else if (t.id === 'food-q') { $('foods').innerHTML = V.foods(); main.scrollTop = 0; } else if (t.id === 'g') upG(); else if (t.id === 'kg') U.kg = parse(t.value); else if (t.closest && t.closest('#sp')) A.upSport(t); else if (t.closest && t.closest('#set')) prev(); });
   addEventListener('paste', e => { if (e.target.id === 'ia-r') setTimeout(() => { const t = $('ia-r'); if (t && t.value.trim()) iaLit(t.value); }, 0); });
   addEventListener('change', e => {
     const t = e.target; if (t.id === 's-fic') { const x = t.files[0]; t.value = ''; $('toast').hidden = true; return void restaurer(x); }
